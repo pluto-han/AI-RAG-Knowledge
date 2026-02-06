@@ -1,67 +1,60 @@
-# docker-comopse -f docker-compose-environment.yml up -d
 version: '3'
 services:
-  # 对话模型
-  # ollama pull deepseek-r1:1.5b
-  # 运行模型
-  # ollama run deepseek-r1:1.5b
-  # 联网模型
-  # ollama pull nomic-embed-text
-  ollama:
+  ai-ollama:
     image: ollama/ollama:0.5.10
-    container_name: ollama
+    container_name: ai-ollama
     restart: unless-stopped
     ports:
       - "11434:11434"
-  redis:
+
+  ai-redis: # 内部服务名改了，防止 compose 混淆
     image: redis:6.2
-    container_name: redis
+    container_name: ai-redis
     restart: always
-    hostname: redis
+    hostname: ai-redis
     privileged: true
     ports:
-      - 16379:6379
+      - 26379:6379 # 宿主机端口从 16379 改为 26379
     volumes:
       - ./redis/redis.conf:/usr/local/etc/redis/redis.conf
     command: redis-server /usr/local/etc/redis/redis.conf
     networks:
-      - my-network
+      - ai-network # 使用独立网络
     healthcheck:
       test: [ "CMD", "redis-cli", "ping" ]
       interval: 10s
       timeout: 5s
       retries: 3
-  # RedisAdmin https://github.com/joeferner/redis-commander
-  # 账密 admin/admin
-  redis-admin:
+
+  ai-redis-admin:
     image: spryker/redis-commander:0.8.0
-    container_name: redis-admin
-    hostname: redis-commander
+    container_name: ai-redis-admin
+    hostname: ai-redis-commander
     restart: always
     ports:
-      - 8081:8081
+      - 8082:8081 # 宿主机端口从 8081 改为 8082
     environment:
-      - REDIS_HOSTS=local:redis:6379
+      - REDIS_HOSTS=local:ai-redis:6379 # 指向新的内部服务名
       - HTTP_USER=admin
-      - HTTP_PASSWORD=admin
+      - HTTP_PASSWORD=AEC.love.2003205
       - LANG=C.UTF-8
       - LANGUAGE=C.UTF-8
       - LC_ALL=C.UTF-8
     networks:
-      - my-network
+      - ai-network
     depends_on:
-      redis:
+      ai-redis:
         condition: service_healthy
 
-  vector_db:
-    image: pgvector/pgvector:v0.5.0
-    container_name: vector_db
+  ai-vector_db:
+    image: pgvector/pgvector:0.8.1-pg18-trixie
+    container_name: ai-vector_db
     restart: always
     environment:
       - POSTGRES_USER=postgres
-      - POSTGRES_PASSWORD=postgres
+      - POSTGRES_PASSWORD=AEC.love.2003205
       - POSTGRES_DB=springai
-      - PGPASSWORD=postgres
+      - PGPASSWORD=AEC.love.2003205
     volumes:
       - ./pgvector/sql/init.sql:/docker-entrypoint-initdb.d/init.sql
     logging:
@@ -69,15 +62,15 @@ services:
         max-size: 10m
         max-file: "3"
     ports:
-      - '5432:5432'
+      - '15432:5432' # 建议：如果以后还有其他项目，把 5432 也改掉
     healthcheck:
       test: "pg_isready -U postgres -d vector_store"
       interval: 2s
       timeout: 20s
       retries: 10
     networks:
-      - my-network
+      - ai-network
 
 networks:
-  my-network:
+  ai-network: # 网络名也改了，彻底隔离
     driver: bridge
