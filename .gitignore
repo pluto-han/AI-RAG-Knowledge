@@ -42,3 +42,4 @@ build/
 /package.json
 /package-lock.json
 /data/
+/data/log/
