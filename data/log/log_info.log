@@ -632,3 +632,108 @@ java.lang.IllegalArgumentException: Name for argument of type [java.lang.String]
 26-02-06.15:04:06.995 [http-nio-8090-exec-1] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
 26-02-06.15:04:06.996 [http-nio-8090-exec-1] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
 26-02-06.15:04:06.997 [http-nio-8090-exec-1] INFO  DispatcherServlet      - Completed initialization in 1 ms
+26-02-06.17:25:55.699 [main            ] INFO  Application            - Starting Application using Java 17.0.12 with PID 78750 (/Users/darkblue/project/ai-rag-knowledge/ai-rag-knowledge/ai-rag-knowledge-app/target/classes started by darkblue in /Users/darkblue/project/ai-rag-knowledge/ai-rag-knowledge)
+26-02-06.17:25:55.702 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+26-02-06.17:25:56.279 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+26-02-06.17:25:56.281 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+26-02-06.17:25:56.301 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 9 ms. Found 0 Redis repository interfaces.
+26-02-06.17:25:56.579 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8090 (http)
+26-02-06.17:25:56.587 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8090"]
+26-02-06.17:25:56.588 [main            ] INFO  StandardService        - Starting service [Tomcat]
+26-02-06.17:25:56.588 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+26-02-06.17:25:56.619 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+26-02-06.17:25:56.619 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 860 ms
+26-02-06.17:25:56.980 [main            ] INFO  Version                - Redisson 3.44.0
+26-02-06.17:25:56.997 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+26-02-06.17:25:57.089 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-02-06.17:25:57.103 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-02-06.17:25:57.503 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8090"]
+26-02-06.17:25:57.508 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8090 (http) with context path ''
+26-02-06.17:25:57.515 [main            ] INFO  Application            - Started Application in 2.465 seconds (process running for 3.029)
+26-02-06.17:26:37.070 [http-nio-8090-exec-1] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+26-02-06.17:26:37.070 [http-nio-8090-exec-1] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+26-02-06.17:26:37.072 [http-nio-8090-exec-1] INFO  DispatcherServlet      - Completed initialization in 2 ms
+26-02-06.17:29:59.317 [main            ] INFO  Application            - Starting Application using Java 17.0.12 with PID 79537 (/Users/darkblue/project/ai-rag-knowledge/ai-rag-knowledge/ai-rag-knowledge-app/target/classes started by darkblue in /Users/darkblue/project/ai-rag-knowledge/ai-rag-knowledge)
+26-02-06.17:29:59.318 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+26-02-06.17:29:59.721 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+26-02-06.17:29:59.723 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+26-02-06.17:29:59.740 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 8 ms. Found 0 Redis repository interfaces.
+26-02-06.17:30:00.003 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8090 (http)
+26-02-06.17:30:00.009 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8090"]
+26-02-06.17:30:00.010 [main            ] INFO  StandardService        - Starting service [Tomcat]
+26-02-06.17:30:00.010 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+26-02-06.17:30:00.046 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+26-02-06.17:30:00.047 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 702 ms
+26-02-06.17:30:00.372 [main            ] INFO  Version                - Redisson 3.44.0
+26-02-06.17:30:00.390 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+26-02-06.17:30:00.485 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-02-06.17:30:00.499 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-02-06.17:30:00.886 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8090"]
+26-02-06.17:30:00.891 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8090 (http) with context path ''
+26-02-06.17:30:00.898 [main            ] INFO  Application            - Started Application in 1.898 seconds (process running for 2.271)
+26-02-06.17:30:19.493 [http-nio-8090-exec-1] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+26-02-06.17:30:19.494 [http-nio-8090-exec-1] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+26-02-06.17:30:19.495 [http-nio-8090-exec-1] INFO  DispatcherServlet      - Completed initialization in 1 ms
+26-02-06.17:31:49.312 [main            ] INFO  Application            - Starting Application using Java 17.0.12 with PID 79912 (/Users/darkblue/project/ai-rag-knowledge/ai-rag-knowledge/ai-rag-knowledge-app/target/classes started by darkblue in /Users/darkblue/project/ai-rag-knowledge/ai-rag-knowledge)
+26-02-06.17:31:49.314 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+26-02-06.17:31:49.816 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+26-02-06.17:31:49.818 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+26-02-06.17:31:49.836 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 9 ms. Found 0 Redis repository interfaces.
+26-02-06.17:31:50.098 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8090 (http)
+26-02-06.17:31:50.105 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8090"]
+26-02-06.17:31:50.106 [main            ] INFO  StandardService        - Starting service [Tomcat]
+26-02-06.17:31:50.106 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+26-02-06.17:31:50.144 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+26-02-06.17:31:50.145 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 796 ms
+26-02-06.17:31:50.485 [main            ] INFO  Version                - Redisson 3.44.0
+26-02-06.17:31:50.504 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+26-02-06.17:31:50.607 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-02-06.17:31:50.628 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-02-06.17:31:51.021 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8090"]
+26-02-06.17:31:51.026 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8090 (http) with context path ''
+26-02-06.17:31:51.032 [main            ] INFO  Application            - Started Application in 2.242 seconds (process running for 2.977)
+26-02-06.17:32:00.264 [http-nio-8090-exec-1] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+26-02-06.17:32:00.264 [http-nio-8090-exec-1] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+26-02-06.17:32:00.265 [http-nio-8090-exec-1] INFO  DispatcherServlet      - Completed initialization in 1 ms
+26-02-06.17:40:28.625 [main            ] INFO  Application            - Starting Application using Java 17.0.12 with PID 81533 (/Users/darkblue/project/ai-rag-knowledge/ai-rag-knowledge/ai-rag-knowledge-app/target/classes started by darkblue in /Users/darkblue/project/ai-rag-knowledge/ai-rag-knowledge)
+26-02-06.17:40:28.626 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+26-02-06.17:40:29.153 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+26-02-06.17:40:29.155 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+26-02-06.17:40:29.177 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+26-02-06.17:40:29.431 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8090 (http)
+26-02-06.17:40:29.437 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8090"]
+26-02-06.17:40:29.438 [main            ] INFO  StandardService        - Starting service [Tomcat]
+26-02-06.17:40:29.438 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+26-02-06.17:40:29.472 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+26-02-06.17:40:29.473 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 774 ms
+26-02-06.17:40:29.811 [main            ] INFO  Version                - Redisson 3.44.0
+26-02-06.17:40:29.829 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+26-02-06.17:40:29.930 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-02-06.17:40:29.961 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-02-06.17:40:30.369 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8090"]
+26-02-06.17:40:30.374 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8090 (http) with context path ''
+26-02-06.17:40:30.381 [main            ] INFO  Application            - Started Application in 2.079 seconds (process running for 2.47)
+26-02-06.17:40:35.778 [http-nio-8090-exec-1] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+26-02-06.17:40:35.779 [http-nio-8090-exec-1] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+26-02-06.17:40:35.782 [http-nio-8090-exec-1] INFO  DispatcherServlet      - Completed initialization in 3 ms
+26-02-06.17:42:49.302 [main            ] INFO  Application            - Starting Application using Java 17.0.12 with PID 81985 (/Users/darkblue/project/ai-rag-knowledge/ai-rag-knowledge/ai-rag-knowledge-app/target/classes started by darkblue in /Users/darkblue/project/ai-rag-knowledge/ai-rag-knowledge)
+26-02-06.17:42:49.303 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+26-02-06.17:42:49.655 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+26-02-06.17:42:49.657 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+26-02-06.17:42:49.676 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 9 ms. Found 0 Redis repository interfaces.
+26-02-06.17:42:49.970 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8090 (http)
+26-02-06.17:42:49.976 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8090"]
+26-02-06.17:42:49.977 [main            ] INFO  StandardService        - Starting service [Tomcat]
+26-02-06.17:42:49.977 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+26-02-06.17:42:50.014 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+26-02-06.17:42:50.014 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 689 ms
+26-02-06.17:42:50.339 [main            ] INFO  Version                - Redisson 3.44.0
+26-02-06.17:42:50.356 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+26-02-06.17:42:50.454 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-02-06.17:42:50.469 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-02-06.17:42:50.894 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8090"]
+26-02-06.17:42:50.899 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8090 (http) with context path ''
+26-02-06.17:42:50.906 [main            ] INFO  Application            - Started Application in 1.956 seconds (process running for 2.276)
+26-02-06.17:43:03.661 [http-nio-8090-exec-1] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+26-02-06.17:43:03.663 [http-nio-8090-exec-1] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+26-02-06.17:43:03.665 [http-nio-8090-exec-1] INFO  DispatcherServlet      - Completed initialization in 2 ms
